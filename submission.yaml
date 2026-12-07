@@ -1,0 +1,250 @@
+{
+  "schema_version": "1.0-draft",
+  "submission_mode": "final",
+  "milestone": 3,
+  "student": {
+    "name": "Benjamin Taylor",
+    "purdue_email": "tayl1207@purdue.edu",
+    "puid": "PROTECTED_INFORMATION"
+  },
+  "product": {
+    "title": "Dependinator",
+    "stakeholder_path": "real",
+    "brief_file": "brief.md",
+    "tldr_pitch": "Dependinator helps software teams decide whether to upgrade a package. It rates the risk, recommends whether to proceed, and explains what the team should check next."
+  },
+  "supporting_artifacts": [
+    {
+      "path": "supporting/product/README.md",
+      "kind": "product_readme",
+      "location_type": "included",
+      "description": "Setup, first case, changes, limits, and next step."
+    },
+    {
+      "path": "supporting/product/Dependinator.exe",
+      "kind": "product",
+      "location_type": "included",
+      "description": "Windows x64 executable with the model and dataset built in."
+    },
+    {
+      "path": "supporting/product/Dependinator_Offline.html",
+      "kind": "product",
+      "location_type": "included",
+      "description": "Self-contained offline browser version of the same app."
+    },
+    {
+      "path": "supporting/product/Source-and-data.zip",
+      "kind": "product_source",
+      "location_type": "included",
+      "description": "Implementation, dataset, model, release sources, trial records and test scripts."
+    },
+    {
+      "path": "supporting/product/Bun-LICENSE.md",
+      "kind": "license",
+      "location_type": "included",
+      "description": "License for the bundled runtime."
+    },
+    {
+      "path": "supporting/product/Verify-Windows.cmd",
+      "kind": "verification",
+      "location_type": "included",
+      "description": "Starts the self-test on Windows."
+    },
+    {
+      "path": "supporting/product/Agent-instructions.md",
+      "kind": "agent_guide",
+      "location_type": "included",
+      "description": "How an assistant gets an assessment and explains it."
+    },
+    {
+      "path": "supporting/product/request.json",
+      "kind": "example_input",
+      "location_type": "included",
+      "description": "Exact input for the ajv example."
+    },
+    {
+      "path": "supporting/product/Dependinator_Input_Example.pdf",
+      "kind": "input_guide",
+      "location_type": "included",
+      "description": "Field definitions and three verified scan scenarios."
+    },
+    {
+      "path": "supporting/product/Dependinator_100_Upgrade_Decisions.pdf",
+      "kind": "casebook",
+      "location_type": "included",
+      "description": "One hundred case-specific recommendations and explanations."
+    },
+    {
+      "path": "supporting/product/Dependinator_Stakeholder_Report.pdf",
+      "kind": "stakeholder_report",
+      "location_type": "included",
+      "description": "Background report prepared before the final stakeholder meeting."
+    },
+    {
+      "path": "supporting/evaluation/README.md",
+      "kind": "evaluation_readme",
+      "location_type": "included",
+      "description": "Evaluation question, method, results, limits and reproduction steps."
+    },
+    {
+      "path": "supporting/evaluation/trial-method.md",
+      "kind": "results_evidence",
+      "location_type": "included",
+      "description": "Original notes on case selection, assistant access and blinding."
+    },
+    {
+      "path": "supporting/evaluation/paired-results.json",
+      "kind": "results_evidence",
+      "location_type": "included",
+      "description": "Original 32-case comparison with simulated targets and both sets of estimates."
+    },
+    {
+      "path": "supporting/evaluation/ajv-result.json",
+      "kind": "results_evidence",
+      "location_type": "included",
+      "description": "Unedited CLI assessment for D09205."
+    },
+    {
+      "path": "supporting/evaluation/webpack-result.json",
+      "kind": "results_evidence",
+      "location_type": "included",
+      "description": "Unedited CLI assessment for D09201, including the downtime miss."
+    }
+  ],
+  "evidence_manifest": [
+    {
+      "evidence_id": "EV-001",
+      "kind": "stakeholder_agreement",
+      "description": "Original individual stakeholder agreement carried forward from Milestone 1; visible signature retained unchanged.",
+      "path": "evidence/real/RS-01/ai-product-stakeholder-agreement.pdf"
+    },
+    {
+      "evidence_id": "EV-002",
+      "kind": "personal_email_consent_audio",
+      "description": "Original personal-email consent audio carried forward from Milestone 1; contents not independently verified; not a Milestone 2 review recording.",
+      "path": "evidence/real/RS-01/Dependiator.m4a"
+    },
+    {
+      "evidence_id": "EV-003",
+      "kind": "stakeholder_brief",
+      "description": "PDF export of the exact brief text the student states was sent to the stakeholder",
+      "path": "evidence/real/RS-01/stakeholder-brief.pdf"
+    },
+    {
+      "evidence_id": "EV-004",
+      "kind": "review_session_recording",
+      "description": "Original final review audio; both supplied audio uploads have identical bytes.",
+      "path": "evidence/real/RS-01/final-review.m4a"
+    },
+    {
+      "evidence_id": "EV-005",
+      "kind": "stakeholder_feedback",
+      "description": "Original signed feedback with six ratings.",
+      "path": "evidence/real/RS-01/final-feedback-original.pdf"
+    },
+    {
+      "evidence_id": "EV-006",
+      "kind": "showcase_release",
+      "description": "Original stakeholder release. David declined all public release.",
+      "path": "evidence/real/RS-01/showcase-original.pdf"
+    },
+    {
+      "evidence_id": "EV-007",
+      "kind": "supplemental_readable_copy",
+      "description": "Reading copy of EV-005. Empty PDF fields that obscured David\u2019s existing names, dates and signature were removed. The signed original is EV-005.",
+      "path": "evidence/real/RS-01/feedback-readable-copy.pdf"
+    }
+  ],
+  "intake_file_decisions": [],
+  "student_attestations": {
+    "structured_information_is_accurate": true,
+    "work_is_individual": true,
+    "evidence_is_complete_and_unaltered": true,
+    "no_material_misrepresentation": true,
+    "student_name": "Benjamin Taylor",
+    "date": "2026-12-06"
+  },
+  "final_product": {
+    "readme_file": "supporting/product/README.md"
+  },
+  "results": {
+    "mode": "evaluation",
+    "readme_file": "supporting/evaluation/README.md"
+  },
+  "showcase_release_file": "showcase-release.md",
+  "path_transition": {
+    "kind": "unchanged",
+    "instructor_approval_email_pdf": null,
+    "virtual_persona_changed_after_m2": false,
+    "persona_change_approval_email_pdf": null
+  },
+  "real_stakeholders": [
+    {
+      "stakeholder_id": "RS-01",
+      "name": "David Taylor",
+      "email": "rok@rhomemail.com",
+      "role_and_affiliation": "Senior Developer at OCLC; participating personally, without confirmed OCLC sponsorship or approval",
+      "relationship": "family",
+      "is_purdue_student": false,
+      "direct_interest": "He wants a faster way to assess the risks of packages and dependencies safely so the work takes less time and makes his job easier.",
+      "stakeholder_brief_pdf": "evidence/real/RS-01/stakeholder-brief.pdf",
+      "agreement": {
+        "kind": "individual",
+        "approval_method": "signed_form",
+        "agreement_pdf": "evidence/real/RS-01/ai-product-stakeholder-agreement.pdf",
+        "approval_email_pdf": null,
+        "shared_student_count": null,
+        "shared_group_id": null,
+        "additional_agreement_pdfs": []
+      },
+      "validation": {
+        "method": "personal_email_audio",
+        "audio_file": "evidence/real/RS-01/Dependiator.m4a"
+      },
+      "review_session": {
+        "recording_file": "evidence/real/RS-01/final-review.m4a",
+        "summary_file": null
+      },
+      "stakeholder_feedback": {
+        "source_method": "signed_pdf",
+        "feedback_pdf": "evidence/real/RS-01/final-feedback-original.pdf",
+        "rubric_version": "aip-stakeholder-rubric-v2",
+        "ratings": [
+          {
+            "criterion_id": "SF-1",
+            "rating": 4
+          },
+          {
+            "criterion_id": "SF-2",
+            "rating": 5
+          },
+          {
+            "criterion_id": "SF-3",
+            "rating": 4
+          },
+          {
+            "criterion_id": "SF-4",
+            "rating": 5
+          },
+          {
+            "criterion_id": "SF-5",
+            "rating": 4
+          },
+          {
+            "criterion_id": "SF-6",
+            "rating": 5
+          }
+        ],
+        "optional_comment_exact": null
+      },
+      "showcase_release": {
+        "release_pdf": "evidence/real/RS-01/showcase-original.pdf",
+        "stakeholder_decision": "none",
+        "lower_level": null,
+        "name_allowed": true,
+        "organization_allowed": false,
+        "organization_display": null
+      }
+    }
+  ]
+}
